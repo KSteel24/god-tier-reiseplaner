@@ -1,4 +1,4 @@
-:HL["/god-tier-reiseplaner/_next/static/chunks/0ulftnt5e1gn6.css","style"]
+:HL["/god-tier-reiseplaner/_next/static/chunks/1q9ass3_xvs8i.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"oJ9IFnEPT8KDVwGq25wiQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dmdW7WxWTYp8wNjZcx-rA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
